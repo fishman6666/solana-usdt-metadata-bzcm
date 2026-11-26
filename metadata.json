@@ -1,0 +1,15 @@
+{
+  "name": "USDT",
+  "symbol": "USDT",
+  "description": "USDT token on Solana",
+  "image": "https://fishman6666.github.io/solana-usdt-metadata-bzcm/logo.png",
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://fishman6666.github.io/solana-usdt-metadata-bzcm/logo.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
